@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block content %}
+  <div class="p-4 p-md-5 mb-4 bg-body-tertiary rounded-3 shadow-sm hero">
+    <div class="container-fluid py-3">
+      <h1 class="display-6 fw-bold" id="t_hero_title">AI-powered Crop & Fertilizer Recommendation</h1>
+      <p class="col-md-8 fs-5" id="t_hero_sub">Use data-driven insights to select the best crop and fertilizer for your field conditions.</p>
+      <div class="d-grid gap-2 d-sm-flex">
+        <a href="{{ url_for('crop') }}" class="btn btn-success btn-lg px-4 gap-3"><i class="fa-solid fa-wheat-awn me-2"></i><span id="t_go_crop">Crop Recommendation</span></a>
+        <a href="{{ url_for('fertilizer') }}" class="btn btn-outline-success btn-lg px-4"><i class="fa-solid fa-flask me-2"></i><span id="t_go_fert">Fertilizer Recommendation</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-6">
+      <div class="card h-100 hover-card shadow-sm">
+        <img src="{{ url_for('static', filename='images/crops.svg') }}" class="card-img-top" alt="crops">
+        <div class="card-body">
+          <h5 class="card-title" id="t_card_crop_title">Crop Recommendation</h5>
+          <p class="card-text" id="t_card_crop_desc">Predict the best crop based on soil nutrients and weather.</p>
+          <a href="{{ url_for('crop') }}" class="btn btn-success" id="t_card_crop_btn">Start</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100 hover-card shadow-sm">
+        <img src="{{ url_for('static', filename='images/fertilizer.svg') }}" class="card-img-top" alt="fertilizer">
+        <div class="card-body">
+          <h5 class="card-title" id="t_card_fert_title">Fertilizer Recommendation</h5>
+          <p class="card-text" id="t_card_fert_desc">Choose the right fertilizer for optimal yield and soil health.</p>
+          <a href="{{ url_for('fertilizer') }}" class="btn btn-success" id="t_card_fert_btn">Start</a>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock %}

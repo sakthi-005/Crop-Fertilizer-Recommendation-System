@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-8">
+    <div class="card shadow-lg">
+      <div class="row g-0">
+        <div class="col-md-4">
+          <img src="{{ url_for('static', filename= 'images/' + (kind == 'crop' and 'crops.svg' or 'fertilizer.svg')) }}" class="img-fluid rounded-start h-100 object-fit-cover" alt="result">
+        </div>
+        <div class="col-md-8">
+          <div class="card-body">
+            <h5 class="card-title" id="t_result_title">Recommendation Result</h5>
+            <p class="card-text fs-4">
+              {% if kind == 'crop' %}
+                <span id="t_result_crop">Recommended Crop:</span>
+              {% else %}
+                <span id="t_result_fert">Recommended Fertilizer:</span>
+              {% endif %}
+              <span class="badge text-bg-success ms-2">{{ prediction }}</span>
+            </p>
+            <a href="{{ url_for('index') }}" class="btn btn-outline-success"><i class="fa-solid fa-house me-2"></i><span id="t_back_home">Back to Home</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,36 @@
+{
+  "title": "Crop & Fertilizer Recommendation",
+  "login": "Login",
+  "logout": "Logout",
+  "language": "Language",
+  "crop": "Crop Recommendation",
+  "fertilizer": "Fertilizer Recommendation",
+  "predict": "Predict",
+
+  "hero_title": "AI-powered Crop & Fertilizer Recommendation",
+  "hero_sub": "Use data-driven insights to select the best crop and fertilizer for your field conditions.",
+
+  "card_crop_desc": "Predict the best crop based on soil nutrients and weather.",
+  "card_fert_desc": "Choose the right fertilizer for optimal yield and soil health.",
+  "start": "Start",
+
+  "temperature": "Temperature (°C)",
+  "humidity": "Humidity (%)",
+  "ph": "pH",
+  "rainfall": "Rainfall (mm)",
+
+  "register_title": "Create account",
+  "login_title": "Welcome back",
+  "username": "Username",
+  "password": "Password",
+  "register": "Register",
+  "have_account": "Have an account? Login",
+  "create_account": "New here? Create account",
+
+  "result_title": "Recommendation Result",
+  "result_crop": "Recommended Crop:",
+  "result_fert": "Recommended Fertilizer:",
+  "back_home": "Back to Home",
+
+  "footer": "Smart recommendations for better yields"
+}

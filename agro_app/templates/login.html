@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="d-flex align-items-center justify-content-center" style="min-height: 70vh;">
+  <div class="card shadow-lg border-0" style="width: 420px;">
+    <div class="card-body p-4">
+      <h5 class="card-title text-center mb-3">
+        <i class="fa-solid fa-leaf text-success me-2"></i>
+        {% if mode == 'register' %}<span id="t_register">Create account</span>{% else %}<span id="t_login_title">Welcome back</span>{% endif %}
+      </h5>
+      <form method="post" action="{{ url_for(mode == 'register' and 'register' or 'login') }}" class="needs-validation" novalidate>
+        <div class="mb-3">
+          <label class="form-label" for="username" id="t_username">Username</label>
+          <input type="text" class="form-control" id="username" name="username" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label" for="password" id="t_password">Password</label>
+          <input type="password" class="form-control" id="password" name="password" required>
+        </div>
+        <button class="btn btn-success w-100" type="submit">
+          {% if mode == 'register' %}<span id="t_register_btn">Register</span>{% else %}<span id="t_login_btn">Login</span>{% endif %}
+        </button>
+      </form>
+      <div class="text-center mt-3">
+        {% if mode == 'register' %}
+          <a href="{{ url_for('login') }}" id="t_have_account">Have an account? Login</a>
+        {% else %}
+          <a href="{{ url_for('register') }}" id="t_create_account">New here? Create account</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

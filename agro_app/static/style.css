@@ -1,0 +1,17 @@
+:root{--green:#198754;--green-2:#2fbf71;--yellow:#f5df65}
+
+.bg-gradient{background: linear-gradient(135deg, rgba(47,191,113,0.08), rgba(245,223,101,0.12)); min-height: 100vh;}
+
+.hero{background: linear-gradient(120deg, rgba(47,191,113,0.15), rgba(245,223,101,0.25));}
+
+.hover-card{transition: transform .2s ease, box-shadow .2s ease;}
+.hover-card:hover{transform: translateY(-4px); box-shadow: 0 1rem 2rem rgba(0,0,0,.15)!important;}
+
+.navbar-brand{letter-spacing: .3px}
+
+/* Buttons */
+.btn{transition: transform .15s ease;}
+.btn:hover{transform: translateY(-1px);}
+
+/* Utility */
+.object-fit-cover{object-fit: cover;}
